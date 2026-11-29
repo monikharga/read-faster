@@ -1,0 +1,12 @@
+---
+title: "OpenAI counter-sues Apple over alleged theft of trade secrets"
+description: "A countersuit, filed in California on Friday, alleged that Apple gained confidential information through the hiring of a former OpenAI…"
+pubDate: 2026-11-28T11:35:34.000Z
+source: "https://www.bbc.co.uk/news/articles/cm15ekqvlezeo?at_medium=RSS&at_campaign=rss"
+sourceName: "BBC Technology"
+summary: "A countersuit, filed in California on Friday, alleged that Apple gained confidential information through the hiring of a former OpenAI employee and accuses it of discouraging hardware suppliers from working on future OpenAI devices. OpenAI is developing AI-enabled personal devices, which it claims in the countersuit could threaten to \"outcompete Apple on what Apple views as its own turf\". The filing alleged Apple had gained confidential information by rehiring a former employee who had worked at OpenAI for six months. A spokesperson for Apple said: \"This case is about OpenAI employees deliberately stealing, accessing, and using Apple's secret and confidential information regarding our unreleased technologies, processes, and products - not about inadvertent retention of Apple information.\" In its own lawsuit, the tech giant alleged that at least two long-time Apple workers who left the company to join OpenAI took part in a \"pattern of theft\" by emailing themselves internal Apple information."
+---
+
+A countersuit, filed in California on Friday, alleged that Apple gained confidential information through the hiring of a former OpenAI employee and accuses it of discouraging hardware suppliers from working on future OpenAI devices. OpenAI is developing AI-enabled personal devices, which it claims in the countersuit could threaten to "outcompete Apple on what Apple views as its own turf". The filing alleged Apple had gained confidential information by rehiring a former employee who had worked at OpenAI for six months.
+
+A spokesperson for Apple said: "This case is about OpenAI employees deliberately stealing, accessing, and using Apple's secret and confidential information regarding our unreleased technologies, processes, and products - not about inadvertent retention of Apple information." In its own lawsuit, the tech giant alleged that at least two long-time Apple workers who left the company to join OpenAI took part in a "pattern of theft" by emailing themselves internal Apple information.
