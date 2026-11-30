@@ -1,0 +1,12 @@
+---
+title: "Nvidia tightens chip controls with new hires and tracking requirements"
+description: "On Monday, Nvidia announced the creation of new C-suite level positions focused on security and governance, including those of chief…"
+pubDate: 2026-11-30T16:15:45.000Z
+source: "https://techcrunch.com/2026/11/30/nvidia-tightens-chip-controls-with-new-hires-and-tracking-requirements/"
+sourceName: "TechCrunch"
+summary: "On Monday, Nvidia announced the creation of new C-suite level positions focused on security and governance, including those of chief compliance officer and chief security officer. Crucially, Fleet Intelligence does not provide data directly to Nvidia and cannot unilaterally identify smuggled inventory. Earlier this month, the company was rocked by news of an extramarital affair between Jensen Huang and with former Megaspeed executive Alice Huang, who both purchased GPUs from Nvidia and reportedly maintained contacts with Chinese intelligence services. Since Huang's reinstatement, Nvidia's cutting-edge Blackwell GPUs — which are banned from export to China — have been located at a Megaspeed-linked data center in China. The new measures come just days before Jensen Huang testifies before Congress, where he will likely face tough questions about potential export control violations. Huang is scheduled to appear before various China-focused House committees on Tuesday, followed by public testimony before the Senate Banking Committee on Thursday."
+---
+
+On Monday, Nvidia announced the creation of new C-suite level positions focused on security and governance, including those of chief compliance officer and chief security officer. Crucially, Fleet Intelligence does not provide data directly to Nvidia and cannot unilaterally identify smuggled inventory. Earlier this month, the company was rocked by news of an extramarital affair between Jensen Huang and with former Megaspeed executive Alice Huang, who both purchased GPUs from Nvidia and reportedly maintained contacts with Chinese intelligence services.
+
+Since Huang's reinstatement, Nvidia's cutting-edge Blackwell GPUs — which are banned from export to China — have been located at a Megaspeed-linked data center in China. The new measures come just days before Jensen Huang testifies before Congress, where he will likely face tough questions about potential export control violations. Huang is scheduled to appear before various China-focused House committees on Tuesday, followed by public testimony before the Senate Banking Committee on Thursday.

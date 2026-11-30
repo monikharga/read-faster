@@ -1,0 +1,10 @@
+---
+title: "DWP cyber attack likely carried out using AI, says Burnham"
+description: "A cyber attack on the Department for Work and Pensions (DWP) was likely carried out using artificial intelligence (AI) tools,…"
+pubDate: 2026-11-30T16:09:37.000Z
+source: "https://www.bbc.co.uk/news/articles/cm0evxd9x850o?at_medium=RSS&at_campaign=rss"
+sourceName: "BBC Technology"
+summary: "A cyber attack on the Department for Work and Pensions (DWP) was likely carried out using artificial intelligence (AI) tools, Prime Minister Andy Burnham has said. A spokesperson said: \"Most of the questions aren't about missing payments, it is people concerned about their accounts, and self employed people reporting their income.\" The DWP said there were 470 people in the queue for Universal Credit assistance on Monday afternoon, down from 9,500 when phone lines opened in the morning. Watch our pick of standout clips from across the BBC Cyber attack on DWP likely used AI, Burnham says, as he warns technology reaching 'tipping point' Spain's right-wing parties look to form coalition as Sánchez quits Socialist Party over election loss Two men plead guilty to burglary at home of William and Catherine BBC Sound of 2027: Meet your new favourite artists Should I fix my energy bill?"
+---
+
+A cyber attack on the Department for Work and Pensions (DWP) was likely carried out using artificial intelligence (AI) tools, Prime Minister Andy Burnham has said. A spokesperson said: "Most of the questions aren't about missing payments, it is people concerned about their accounts, and self employed people reporting their income." The DWP said there were 470 people in the queue for Universal Credit assistance on Monday afternoon, down from 9,500 when phone lines opened in the morning. Watch our pick of standout clips from across the BBC Cyber attack on DWP likely used AI, Burnham says, as he warns technology reaching 'tipping point' Spain's right-wing parties look to form coalition as Sánchez quits Socialist Party over election loss Two men plead guilty to burglary at home of William and Catherine BBC Sound of 2027: Meet your new favourite artists Should I fix my energy bill?
