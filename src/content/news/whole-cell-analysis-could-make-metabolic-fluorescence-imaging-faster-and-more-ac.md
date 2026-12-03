@@ -1,0 +1,14 @@
+---
+title: "Whole-cell analysis could make metabolic fluorescence imaging faster and more accurate"
+description: "Editors have highlighted the following attributes while ensuring the content's credibility: Pooling NAD(P)H fluorescence photons within cell boundaries reduced lifetime…"
+pubDate: 2026-12-03T03:40:06.000Z
+source: "https://phys.org/news/2026-12-cell-analysis-metabolic-fluorescence-imaging.html"
+sourceName: "Phys.org"
+summary: "Editors have highlighted the following attributes while ensuring the content's credibility: Pooling NAD(P)H fluorescence photons within cell boundaries reduced lifetime estimation errors at low photon counts compared with rectangular binning. Fluorescence lifetime imaging microscopy (FLIM) can measure changes in metabolic cofactors such as NADH and NADPH without fluorescent labels. But these molecules emit relatively little light compared with conventional fluorescent labels, which can make measurements noisy and inaccurate without long imaging times. A team reporting in Biophotonics Discovery has developed an analysis approach aimed at getting more reliable metabolic information from fewer detected photons. Researchers from Tufts University, the University of Arkansas and Texas A&M combined a custom MATLAB fitting algorithm with a method that pools photons from across individual cells. FLIM measures how long molecules remain excited after absorbing light. For NAD(P)H, researchers can separate the fluorescence signal into shorter- and longer-lived components associated with free and protein-bound molecules. The researchers first tested their algorithm using simulated NAD(P)H fluorescence decays ranging from 1,000 to 100,000 photons."
+---
+
+Editors have highlighted the following attributes while ensuring the content's credibility: Pooling NAD(P)H fluorescence photons within cell boundaries reduced lifetime estimation errors at low photon counts compared with rectangular binning. Fluorescence lifetime imaging microscopy (FLIM) can measure changes in metabolic cofactors such as NADH and NADPH without fluorescent labels. But these molecules emit relatively little light compared with conventional fluorescent labels, which can make measurements noisy and inaccurate without long imaging times.
+
+A team reporting in Biophotonics Discovery has developed an analysis approach aimed at getting more reliable metabolic information from fewer detected photons. Researchers from Tufts University, the University of Arkansas and Texas A&M combined a custom MATLAB fitting algorithm with a method that pools photons from across individual cells. FLIM measures how long molecules remain excited after absorbing light.
+
+For NAD(P)H, researchers can separate the fluorescence signal into shorter- and longer-lived components associated with free and protein-bound molecules. The researchers first tested their algorithm using simulated NAD(P)H fluorescence decays ranging from 1,000 to 100,000 photons.

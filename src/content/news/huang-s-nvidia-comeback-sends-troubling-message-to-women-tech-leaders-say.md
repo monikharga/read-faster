@@ -1,0 +1,12 @@
+---
+title: "Huang's Nvidia comeback sends troubling message to women, tech leaders say"
+description: "Martha Lane Fox (speaking here at the Founders Forum Global conference in 2025) said she was flabbergasted by Huang's comeback…"
+pubDate: 2026-12-03T00:31:07.000Z
+source: "https://www.bbc.co.uk/news/articles/cr62pdz2d67eo?at_medium=RSS&at_campaign=rss"
+sourceName: "BBC Technology"
+summary: "Martha Lane Fox (speaking here at the Founders Forum Global conference in 2025) said she was flabbergasted by Huang's comeback When Jensen Huang returned to Nvidia headquarters just 11 days after resigning in disgrace, he was met with applause and chanting. Women working in tech speaking to BBC Tech Life argue the decision risks reinforcing double standards, undermining trust and discouraging women from entering an industry which already struggles to include them. Nvidia announced Huang's reinstatement following his departure amid reporting about extramarital affairs. The company says its board unanimously backed his return after discussions about his candour and ability to lead. \"I'm not making a moral judgment about having an affair,\" said Lane Fox. \"That's not the point - the point is that this is the man controlling the company.\" Jensen Huang was reinstated as the boss of Nvidia 11 days after he resigned Ann Francke, chief executive of the Chartered Management Institute, says commercial success is only part of what the job demands."
+---
+
+Martha Lane Fox (speaking here at the Founders Forum Global conference in 2025) said she was flabbergasted by Huang's comeback When Jensen Huang returned to Nvidia headquarters just 11 days after resigning in disgrace, he was met with applause and chanting. Women working in tech speaking to BBC Tech Life argue the decision risks reinforcing double standards, undermining trust and discouraging women from entering an industry which already struggles to include them. Nvidia announced Huang's reinstatement following his departure amid reporting about extramarital affairs.
+
+The company says its board unanimously backed his return after discussions about his candour and ability to lead. "I'm not making a moral judgment about having an affair," said Lane Fox. "That's not the point - the point is that this is the man controlling the company." Jensen Huang was reinstated as the boss of Nvidia 11 days after he resigned Ann Francke, chief executive of the Chartered Management Institute, says commercial success is only part of what the job demands.
