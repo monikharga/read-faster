@@ -1,0 +1,12 @@
+---
+title: "Jensen Huang says AI chips were smuggled into China in bruising Senate hearing"
+description: "Watch: Key moments from Jensen Huang's first public US Senate hearing Nvidia boss Jensen Huang has told US senators he…"
+pubDate: 2026-12-03T23:02:31.000Z
+source: "https://www.bbc.co.uk/news/articles/cmrrgn7k29wdo?at_medium=RSS&at_campaign=rss"
+sourceName: "BBC Technology"
+summary: "Watch: Key moments from Jensen Huang's first public US Senate hearing Nvidia boss Jensen Huang has told US senators he believes the firm's AI chips were smuggled into China, during a fierce three-hour grilling on Capitol Hill. Held just over a week after Nvidia's board reinstated Huang as its CEO at the urging of President Donald Trump, the hearing at times appeared deeply emotional and damaging for the Nvidia boss. The biggest revelations of Jensen Huang's week in Washington In an interview during the hearing, Trump told the New York Times that he still supported Huang, but he could \"very easily change my mind\" in the coming days. Asked if he believed Megaspeed, the company linked to Alice Huang, had transferred chips to companies in China, Huang replied: \"Based on our investigation, we found no evidence that the claims were true.\" US authorities have been investigating Megaspeed, the biggest buyer of Nvidia chips in South East Asia, since 2024 over suspicions it had helped to ship Nvidia's advanced chips to China."
+---
+
+Watch: Key moments from Jensen Huang's first public US Senate hearing Nvidia boss Jensen Huang has told US senators he believes the firm's AI chips were smuggled into China, during a fierce three-hour grilling on Capitol Hill. Held just over a week after Nvidia's board reinstated Huang as its CEO at the urging of President Donald Trump, the hearing at times appeared deeply emotional and damaging for the Nvidia boss. The biggest revelations of Jensen Huang's week in Washington In an interview during the hearing, Trump told the New York Times that he still supported Huang, but he could "very easily change my mind" in the coming days.
+
+Asked if he believed Megaspeed, the company linked to Alice Huang, had transferred chips to companies in China, Huang replied: "Based on our investigation, we found no evidence that the claims were true." US authorities have been investigating Megaspeed, the biggest buyer of Nvidia chips in South East Asia, since 2024 over suspicions it had helped to ship Nvidia's advanced chips to China.
