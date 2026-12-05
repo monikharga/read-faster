@@ -1,0 +1,12 @@
+---
+title: "Commercial iPhone Spyware UltraMob Went Undetected on Apple's App Store for Six Months"
+description: "A previously unknown Italian spyware vendor named Robco SpA managed to sneak a spyware app into the Apple App Store,…"
+pubDate: 2026-12-05T05:55:22.000Z
+source: "https://thehackernews.com/2026/12/commercial-iphone-spyware-ultramob-went.html"
+sourceName: "The Hacker News"
+summary: "A previously unknown Italian spyware vendor named Robco SpA managed to sneak a spyware app into the Apple App Store, where it managed to stay undetected for six months, according to new findings from Italian digital rights group Osservatorio Nessuno. A shortcut, created and shared via the built-in Shortcuts app, refers to a custom automated workflow that chains multiple app actions together so they run with a single tap or voice command. According to the App Store listing, the app claimed to help users \"understand what's really happening to your network and calls when something isn't working as it should.\" It also included displaying nearby cell towers and accessing technical information to identify \"issues related to coverage or signal quality.\" Infrastructure linked to the operation includes two parts: phishing portals and spyware domains. The phishing infrastructure includes multiple websites, each masquerading as Italian mobile operators, such as Very Mobile, TIM, Vodafone, WindTre, Lyca Mobile, and Kena Mobile."
+---
+
+A previously unknown Italian spyware vendor named Robco SpA managed to sneak a spyware app into the Apple App Store, where it managed to stay undetected for six months, according to new findings from Italian digital rights group Osservatorio Nessuno. A shortcut, created and shared via the built-in Shortcuts app, refers to a custom automated workflow that chains multiple app actions together so they run with a single tap or voice command. According to the App Store listing, the app claimed to help users "understand what's really happening to your network and calls when something isn't working as it should." It also included displaying nearby cell towers and accessing technical information to identify "issues related to coverage or signal quality." Infrastructure linked to the operation includes two parts: phishing portals and spyware domains.
+
+The phishing infrastructure includes multiple websites, each masquerading as Italian mobile operators, such as Very Mobile, TIM, Vodafone, WindTre, Lyca Mobile, and Kena Mobile.
