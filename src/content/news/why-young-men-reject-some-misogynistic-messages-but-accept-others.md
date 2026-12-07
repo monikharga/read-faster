@@ -1,0 +1,12 @@
+---
+title: "Why young men reject some misogynistic messages but accept others"
+description: "Editors have highlighted the following attributes while ensuring the content's credibility: In workshops with 37 young men aged 16–21, participants…"
+pubDate: 2026-12-07T15:00:10.000Z
+source: "https://phys.org/news/2026-12-young-men-misogynistic-messages.html"
+sourceName: "Phys.org"
+summary: "Editors have highlighted the following attributes while ensuring the content's credibility: In workshops with 37 young men aged 16–21, participants rejected overt misogyny but were more receptive to similar messages framed as unfairness to men or dismissed as jokes. They often recognized harms to men without connecting the content to harms to women or broader gender inequality. Full disclaimer In Australia and around the world, there's a growing concern about the gender-based harms associated with young men's online behaviors. These include misogynistic radicalization, technology-facilitated gender-based violence, AI deepfake pornography and harmful manosphere content. A recent Deakin University study, More Room for Debate: Extending Young Men's Critical Digital Capacities for Gender Justice, led by professor Amanda Keddie with colleagues Connor Deegan, Dr. Elizabeth Little from the Faculty of Arts and Education, suggests that young men's critical engagement with this gendered content is inconsistent."
+---
+
+Editors have highlighted the following attributes while ensuring the content's credibility: In workshops with 37 young men aged 16–21, participants rejected overt misogyny but were more receptive to similar messages framed as unfairness to men or dismissed as jokes. They often recognized harms to men without connecting the content to harms to women or broader gender inequality. Full disclaimer In Australia and around the world, there's a growing concern about the gender-based harms associated with young men's online behaviors.
+
+These include misogynistic radicalization, technology-facilitated gender-based violence, AI deepfake pornography and harmful manosphere content. A recent Deakin University study, More Room for Debate: Extending Young Men's Critical Digital Capacities for Gender Justice, led by professor Amanda Keddie with colleagues Connor Deegan, Dr. Elizabeth Little from the Faculty of Arts and Education, suggests that young men's critical engagement with this gendered content is inconsistent.

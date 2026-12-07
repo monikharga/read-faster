@@ -1,0 +1,12 @@
+---
+title: "A twist in magnetism: Möbius bands open new possibilities for 3D data storage"
+description: "Editors have highlighted the following attributes while ensuring the content's credibility: In iron-coated Möbius bands, magnetic domains were smaller in…"
+pubDate: 2026-12-07T14:20:06.000Z
+source: "https://phys.org/news/2026-12-magnetism-mbius-bands-possibilities-3d.html"
+sourceName: "Phys.org"
+summary: "Editors have highlighted the following attributes while ensuring the content's credibility: In iron-coated Möbius bands, magnetic domains were smaller in strongly curved regions than in flatter regions. Simulations showed that the preferred circulation of magnetic vortices depended on both the handedness of the twist and the direction of the initial magnetizing field. These results show how geometry can control magnetic textures in three dimensions. Full disclaimer As society generates ever-increasing amounts of digital information, especially in the age of artificial intelligence, scientists are looking for new ways to store more data in smaller spaces. While conventional magnetic storage technologies largely rely on flat surfaces, moving into three dimensions could offer new opportunities to increase storage capacity and develop more sophisticated ways of encoding information. Researchers have now demonstrated that this unusual geometry can help control magnetism in three dimensions."
+---
+
+Editors have highlighted the following attributes while ensuring the content's credibility: In iron-coated Möbius bands, magnetic domains were smaller in strongly curved regions than in flatter regions. Simulations showed that the preferred circulation of magnetic vortices depended on both the handedness of the twist and the direction of the initial magnetizing field. These results show how geometry can control magnetic textures in three dimensions.
+
+Full disclaimer As society generates ever-increasing amounts of digital information, especially in the age of artificial intelligence, scientists are looking for new ways to store more data in smaller spaces. While conventional magnetic storage technologies largely rely on flat surfaces, moving into three dimensions could offer new opportunities to increase storage capacity and develop more sophisticated ways of encoding information. Researchers have now demonstrated that this unusual geometry can help control magnetism in three dimensions.
