@@ -1,0 +1,12 @@
+---
+title: "17 years of research strengthen evidence that climate change harms human health"
+description: "Editors have highlighted the following attributes while ensuring the content's credibility: Since 2009, evidence has strengthened for eight of nine…"
+pubDate: 2026-12-08T14:00:03.000Z
+source: "https://phys.org/news/2026-12-years-evidence-climate-human-health.html"
+sourceName: "Phys.org"
+summary: "Editors have highlighted the following attributes while ensuring the content's credibility: Since 2009, evidence has strengthened for eight of nine previously identified ways climate change harms human health. Cutting greenhouse gas emissions can yield near-term health benefits by reducing air pollution. Environmental Protection Agency (EPA) announced plans to rescind the 2009 Endangerment Finding, the agency's own scientific determination that carbon dioxide, methane and other climate-warming gases are a threat to Americans' public health. A new review compares the evidence for the health harms of greenhouse gases in 2026 with what we knew back in 2009. The review is a resource that researchers, lawyers, policymakers and the public can use to advance the fight against climate change and for environmental health. \"The transition away from fossil fuels is one of the largest and most affordable health opportunities of our lifetime,\" said Jonathan Patz, the review's senior author and an environmental health scientist at the University of Wisconsin–Madison."
+---
+
+Editors have highlighted the following attributes while ensuring the content's credibility: Since 2009, evidence has strengthened for eight of nine previously identified ways climate change harms human health. Cutting greenhouse gas emissions can yield near-term health benefits by reducing air pollution. Environmental Protection Agency (EPA) announced plans to rescind the 2009 Endangerment Finding, the agency's own scientific determination that carbon dioxide, methane and other climate-warming gases are a threat to Americans' public health.
+
+A new review compares the evidence for the health harms of greenhouse gases in 2026 with what we knew back in 2009. The review is a resource that researchers, lawyers, policymakers and the public can use to advance the fight against climate change and for environmental health. "The transition away from fossil fuels is one of the largest and most affordable health opportunities of our lifetime," said Jonathan Patz, the review's senior author and an environmental health scientist at the University of Wisconsin–Madison.
