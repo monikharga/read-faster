@@ -1,0 +1,14 @@
+---
+title: "Artificial tide pools could make coastal breakwaters more sustainable"
+description: "Your browser will ask for permission next Phys.org can't send alerts until you allow them in your browser."
+pubDate: 2026-12-09T17:40:01.000Z
+source: "https://phys.org/news/2026-12-artificial-tide-pools-coastal-breakwaters.html"
+sourceName: "Phys.org"
+summary: "Your browser will ask for permission next Phys.org can't send alerts until you allow them in your browser. Editors have highlighted the following attributes while ensuring the content's credibility: A hypothetical breakwater with artificial tide pools ranked most sustainable among four designs at Naha Port under both comparison methods despite uncertainty in indicator weights. Compared with the conventional design, it increased estimated coral coverage by 9.4%, construction cost by 0.3%, and embodied CO₂ emissions by 1.1%. Full disclaimer Coastal breakwaters protect shorelines, but conventional structures offer limited ecological benefits. Researchers have now found that adding artificial tide pools to a conventional breakwater can improve coral coverage while causing only small increases in construction costs and embodied carbon emissions. Using probabilistic analysis, the study identifies this design as the most sustainable among four alternatives, despite uncertainties in how sustainability indicators are weighted and compared, offering valuable insights for future coastal infrastructure planning. Coastal breakwaters protect ports and shorelines from waves and storm surges, but conventional designs primarily provide this protective function."
+---
+
+Your browser will ask for permission next Phys.org can't send alerts until you allow them in your browser. Editors have highlighted the following attributes while ensuring the content's credibility: A hypothetical breakwater with artificial tide pools ranked most sustainable among four designs at Naha Port under both comparison methods despite uncertainty in indicator weights. Compared with the conventional design, it increased estimated coral coverage by 9.4%, construction cost by 0.3%, and embodied CO₂ emissions by 1.1%.
+
+Full disclaimer Coastal breakwaters protect shorelines, but conventional structures offer limited ecological benefits. Researchers have now found that adding artificial tide pools to a conventional breakwater can improve coral coverage while causing only small increases in construction costs and embodied carbon emissions. Using probabilistic analysis, the study identifies this design as the most sustainable among four alternatives, despite uncertainties in how sustainability indicators are weighted and compared, offering valuable insights for future coastal infrastructure planning.
+
+Coastal breakwaters protect ports and shorelines from waves and storm surges, but conventional designs primarily provide this protective function.
