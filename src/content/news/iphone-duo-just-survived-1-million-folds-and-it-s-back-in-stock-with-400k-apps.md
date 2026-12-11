@@ -1,0 +1,12 @@
+---
+title: "iPhone Duo just survived 1 million folds – and it’s back in stock with 400K apps"
+description: "Samsung Galaxy Z Fold 8 In early November, low inventory suggested that many aspiring iPhone Duo owners wouldn't get their…"
+pubDate: 2026-12-11T18:06:41.000Z
+source: "https://www.zdnet.com/tech/iphone-duo-inventory-folds-app-optimization/"
+sourceName: "ZDNet"
+summary: "Samsung Galaxy Z Fold 8 In early November, low inventory suggested that many aspiring iPhone Duo owners wouldn't get their hands on a Duo in time for Christmas. 2 earnings call included the company's chief operating officer telling investors that the company wasn't sure when iPhone Duo supply and demand would \"be in balance.\" Now, a TechCrunch report notes that iPhone Duo inventory \"seems to be improving,\" citing an X post from leaker and reverse engineer Aaron Perris as evidence. The video opens with a woman holding the iPhone Duo saying, \"So many customers love iPhone Duo, and now there's even more inventory available.\" Also: The iPhone Duo is outselling better foldables from Samsung – but why? Beginning in April 2027, any app or game submission to Apple's App Store, including updates and bug fixes, must include screenshots for the iPhone Duo. This mandate will encourage app developers to optimize their apps for iPhone Duo, as submissions on or after April 2027 will be blocked without Duo screenshots."
+---
+
+Samsung Galaxy Z Fold 8 In early November, low inventory suggested that many aspiring iPhone Duo owners wouldn't get their hands on a Duo in time for Christmas. 2 earnings call included the company's chief operating officer telling investors that the company wasn't sure when iPhone Duo supply and demand would "be in balance." Now, a TechCrunch report notes that iPhone Duo inventory "seems to be improving," citing an X post from leaker and reverse engineer Aaron Perris as evidence. The video opens with a woman holding the iPhone Duo saying, "So many customers love iPhone Duo, and now there's even more inventory available." Also: The iPhone Duo is outselling better foldables from Samsung – but why?
+
+Beginning in April 2027, any app or game submission to Apple's App Store, including updates and bug fixes, must include screenshots for the iPhone Duo. This mandate will encourage app developers to optimize their apps for iPhone Duo, as submissions on or after April 2027 will be blocked without Duo screenshots.

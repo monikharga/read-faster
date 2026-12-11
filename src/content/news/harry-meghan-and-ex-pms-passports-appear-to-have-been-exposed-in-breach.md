@@ -1,0 +1,12 @@
+---
+title: "Harry, Meghan and ex-PMs' passports appear to have been exposed in breach"
+description: "Impact 'very real', says security analyst who says he exploited flaws A US security researcher has released photos online which…"
+pubDate: 2026-12-11T20:56:01.000Z
+source: "https://www.bbc.co.uk/news/articles/c3n0lvylpgevo?at_medium=RSS&at_campaign=rss"
+sourceName: "BBC Technology"
+summary: "Impact 'very real', says security analyst who says he exploited flaws A US security researcher has released photos online which appear to be redacted passports belonging to high-profile figures, including the Duke and Duchess of Sussex. In a blog post on Thursday, Zveare said he had found the six different nations - Nigeria, Ethiopia, Ghana, Zambia, Fiji and Sri Lanka - had \"exposed national security and border control infrastructure\". He told BBC Radio 4's Today programme he was able to exploit them to access information and, in some circumstances, would have been able to approve and deny visa applications in a hack that could expose \"wider implications for world travel\". Zveare added he was able to access the passports of high-profile Britons through the Nigerian immigration system. He said he had been able to access 830,000 international passports and more than 400,000 visa applications through the Nigerian system, including those of Scandinavian royals as well as UK national security adviser Jonathan Powell and Indian Prime Minister Narendra Modi."
+---
+
+Impact 'very real', says security analyst who says he exploited flaws A US security researcher has released photos online which appear to be redacted passports belonging to high-profile figures, including the Duke and Duchess of Sussex. In a blog post on Thursday, Zveare said he had found the six different nations - Nigeria, Ethiopia, Ghana, Zambia, Fiji and Sri Lanka - had "exposed national security and border control infrastructure". He told BBC Radio 4's Today programme he was able to exploit them to access information and, in some circumstances, would have been able to approve and deny visa applications in a hack that could expose "wider implications for world travel".
+
+Zveare added he was able to access the passports of high-profile Britons through the Nigerian immigration system. He said he had been able to access 830,000 international passports and more than 400,000 visa applications through the Nigerian system, including those of Scandinavian royals as well as UK national security adviser Jonathan Powell and Indian Prime Minister Narendra Modi.
