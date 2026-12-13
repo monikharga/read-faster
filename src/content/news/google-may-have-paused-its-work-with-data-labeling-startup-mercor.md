@@ -1,0 +1,12 @@
+---
+title: "Google may have paused its work with data labeling startup Mercor"
+description: "Google has reportedly suspended its work with Mercor, an AI data labeling startup that's spent recent weeks pushing back against…"
+pubDate: 2026-12-12T20:50:56.000Z
+source: "https://techcrunch.com/2026/12/12/google-may-have-paused-its-work-with-data-labeling-startup-mercor/"
+sourceName: "TechCrunch"
+summary: "Google has reportedly suspended its work with Mercor, an AI data labeling startup that's spent recent weeks pushing back against accusations of helping Chinese AI companies catch up to their U.S. But even if the news is ostensibly unrelated, other AI executives aren't acting that way, with Meta's chief AI officer Alexandr Wang posting, \"fuck around find out.\" Wang, who'd previously described the accusations against Mercor as \"pretty concerning,\" joined Meta after the social media giant made a $14.3 billion investment in his data labeling startup Scale AI — a deal that also cost Scale some customer relationships. vendors.\" While the post didn't name specific vendors, an anonymous X account claiming to be a Mercor employee accused their supposed employer of allowing Chinese companies to distill U.S. Mercor CEO Brendan Foody (pictured above) responded by saying \"the allegations are false\" and insisting the company has \"a strict policy against distillation.\" \"Sales to China account for less than 1% of our revenue,\" Foody added."
+---
+
+Google has reportedly suspended its work with Mercor, an AI data labeling startup that's spent recent weeks pushing back against accusations of helping Chinese AI companies catch up to their U.S. But even if the news is ostensibly unrelated, other AI executives aren't acting that way, with Meta's chief AI officer Alexandr Wang posting, "fuck around find out." Wang, who'd previously described the accusations against Mercor as "pretty concerning," joined Meta after the social media giant made a $14.3 billion investment in his data labeling startup Scale AI — a deal that also cost Scale some customer relationships. vendors." While the post didn't name specific vendors, an anonymous X account claiming to be a Mercor employee accused their supposed employer of allowing Chinese companies to distill U.S.
+
+Mercor CEO Brendan Foody (pictured above) responded by saying "the allegations are false" and insisting the company has "a strict policy against distillation." "Sales to China account for less than 1% of our revenue," Foody added.
