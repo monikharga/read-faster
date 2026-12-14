@@ -1,0 +1,12 @@
+---
+title: "Apple says Siri Recap and Live Rewind won’t ship with its latest software update"
+description: "Apple's latest software release brings new Siri AI features to its devices, but it doesn't include the audio intelligence tools…"
+pubDate: 2026-12-14T19:32:28.000Z
+source: "https://techcrunch.com/2026/12/14/apple-says-siri-recap-and-live-rewind-wont-ship-with-its-latest-software-update/"
+sourceName: "TechCrunch"
+summary: "Apple's latest software release brings new Siri AI features to its devices, but it doesn't include the audio intelligence tools Siri Recap and Live Rewind. Apple confirmed the need to refine the features in a statement, which said, \"We are delaying the public release of Siri Recap and Live Rewind while we continue to refine them and address feedback from customers and the broader community. Both features will remain in the developer and public betas, and we look forward to bringing them to more users soon.\" Though the audio Intelligence features are delayed, Siri AI is being upgraded in a number of ways. For starters, Apple is adding support for four new languages across iPhone, iPad, Mac, Apple Watch, and Apple Vision Pro — Chinese (Traditional), Norwegian, Turkish, and Vietnamese — in addition to English, French, Japanese, Korean, Portuguese, and Spanish. On Apple TV 4K, Siri AI will be supported in French, Japanese, Korean, Portuguese, and Spanish with the new release."
+---
+
+Apple's latest software release brings new Siri AI features to its devices, but it doesn't include the audio intelligence tools Siri Recap and Live Rewind. Apple confirmed the need to refine the features in a statement, which said, "We are delaying the public release of Siri Recap and Live Rewind while we continue to refine them and address feedback from customers and the broader community. Both features will remain in the developer and public betas, and we look forward to bringing them to more users soon." Though the audio Intelligence features are delayed, Siri AI is being upgraded in a number of ways.
+
+For starters, Apple is adding support for four new languages across iPhone, iPad, Mac, Apple Watch, and Apple Vision Pro — Chinese (Traditional), Norwegian, Turkish, and Vietnamese — in addition to English, French, Japanese, Korean, Portuguese, and Spanish. On Apple TV 4K, Siri AI will be supported in French, Japanese, Korean, Portuguese, and Spanish with the new release.

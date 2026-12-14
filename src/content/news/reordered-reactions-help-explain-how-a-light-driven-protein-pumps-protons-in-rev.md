@@ -1,0 +1,14 @@
+---
+title: "Reordered reactions help explain how a light-driven protein pumps protons in reverse"
+description: "Editors have highlighted the following attributes while ensuring the content's credibility: Three amino acid substitutions turn the outward proton pump…"
+pubDate: 2026-12-14T21:40:01.000Z
+source: "https://phys.org/news/2026-12-reordered-reactions-driven-protein-protons.html"
+sourceName: "Phys.org"
+summary: "Editors have highlighted the following attributes while ensuring the content's credibility: Three amino acid substitutions turn the outward proton pump PspR into a light-driven inward pump. Time-resolved Raman spectroscopy showed that D73F/T78C reverses the order of retinal isomerization and proton uptake: retinal returns to all-trans before accepting a proton. Researchers from the University of Osaka, the University of Tokyo and RIKEN have uncovered a change in the sequence of molecular reactions that helps explain how a light-driven protein reverses the direction of proton transport. Previous research showed that replacing three amino acids in a naturally outward proton-pumping rhodopsin from the bacterium Pseudomonas putida (PspR) converts it into an inward proton pump. Using time-resolved resonance Raman spectroscopy, the researchers tracked how retinal, the light-absorbing pigment inside PspR, changes shape during the protein's reaction cycle. In the original outward-pumping PspR, retinal accepts a proton while still in its bent (13-cis) form and only then returns to its straight (all-trans) form. In the engineered inward pump, the order is reversed: retinal first returns to the straight form and then accepts a proton."
+---
+
+Editors have highlighted the following attributes while ensuring the content's credibility: Three amino acid substitutions turn the outward proton pump PspR into a light-driven inward pump. Time-resolved Raman spectroscopy showed that D73F/T78C reverses the order of retinal isomerization and proton uptake: retinal returns to all-trans before accepting a proton. Researchers from the University of Osaka, the University of Tokyo and RIKEN have uncovered a change in the sequence of molecular reactions that helps explain how a light-driven protein reverses the direction of proton transport.
+
+Previous research showed that replacing three amino acids in a naturally outward proton-pumping rhodopsin from the bacterium Pseudomonas putida (PspR) converts it into an inward proton pump. Using time-resolved resonance Raman spectroscopy, the researchers tracked how retinal, the light-absorbing pigment inside PspR, changes shape during the protein's reaction cycle. In the original outward-pumping PspR, retinal accepts a proton while still in its bent (13-cis) form and only then returns to its straight (all-trans) form.
+
+In the engineered inward pump, the order is reversed: retinal first returns to the straight form and then accepts a proton.
