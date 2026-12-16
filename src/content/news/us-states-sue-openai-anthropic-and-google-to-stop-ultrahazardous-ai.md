@@ -1,0 +1,12 @@
+---
+title: "US states sue OpenAI, Anthropic and Google to stop 'ultrahazardous' AI"
+description: "Attorneys general from Kentucky, New Hampshire, New Mexico and Rhode Island are asking a court to mandate several safety measures,…"
+pubDate: 2026-12-16T14:46:00.000Z
+source: "https://www.bbc.co.uk/news/articles/c3pw4glkp202o?at_medium=RSS&at_campaign=rss"
+sourceName: "BBC Technology"
+summary: "Attorneys general from Kentucky, New Hampshire, New Mexico and Rhode Island are asking a court to mandate several safety measures, including independent oversight and for companies to be held liable for harms caused by their models. \"The guardrails set forth in our complaint are not only intended to rein in high-risk AI - they are also protections for our personal privacy, for our children's safety, and for the infrastructure we depend on every day.\" The lawsuit claims the most advanced AI models could be \"ultrahazardous\" in their risk to people - or an activity which \"necessarily involves a risk of serious harm\". To mitigate what they claim is a significant risk, the attorneys general have asked the court to stop firms from continuing to train and release \"high-risk AI\" until it can be independently verified that the models \"are reasonably safe\". They want \"at least 10% of computing power\" from the firms to be used specifically for safety research, and for the companies to be held \"strictly liable\" for \"harms caused by their development of high-risk AI\"."
+---
+
+Attorneys general from Kentucky, New Hampshire, New Mexico and Rhode Island are asking a court to mandate several safety measures, including independent oversight and for companies to be held liable for harms caused by their models. "The guardrails set forth in our complaint are not only intended to rein in high-risk AI - they are also protections for our personal privacy, for our children's safety, and for the infrastructure we depend on every day." The lawsuit claims the most advanced AI models could be "ultrahazardous" in their risk to people - or an activity which "necessarily involves a risk of serious harm". To mitigate what they claim is a significant risk, the attorneys general have asked the court to stop firms from continuing to train and release "high-risk AI" until it can be independently verified that the models "are reasonably safe".
+
+They want "at least 10% of computing power" from the firms to be used specifically for safety research, and for the companies to be held "strictly liable" for "harms caused by their development of high-risk AI".
