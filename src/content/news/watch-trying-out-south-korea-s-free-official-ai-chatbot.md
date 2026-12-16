@@ -1,0 +1,12 @@
+---
+title: "Watch: Trying out South Korea's free official AI chatbot"
+description: "Video, 00:01:20How South Korea tackles cheating on its college exam Stray Kids say they feel really old after nine years…"
+pubDate: 2026-12-15T23:08:57.000Z
+source: "https://www.bbc.co.uk/news/videos/cwe9klvvydxyo?at_medium=RSS&at_campaign=rss"
+sourceName: "BBC Technology"
+summary: "Video, 00:01:20How South Korea tackles cheating on its college exam Stray Kids say they feel really old after nine years in K-pop - despite all being under 30. Video, 00:00:59Watch: Crowds cross border in major Ukraine-Russia prisoner swap Watch: Massive search operation after mine explosion in West Bengal. Video, 00:01:15Watch: Massive search operation after mine explosion in West Bengal A hug, tears and a message of hope - watch Joanne Young and Gisèle Pelicot's emotional encounter. Video, 00:02:27A hug, tears and a message of hope - watch Joanne Young and Gisèle Pelicot's emotional encounter 'Some of them I do not like': Trump on G20 leaders Video, 00:00:39'Some of them I do not like': Trump on G20 leaders Watch Joanne Young in BBC interview: 'I could have died' Video, 00:04:12Watch Joanne Young in BBC interview: 'I could have died' Scores killed as earthquake strikes mountainous Chinese region. Video, 00:01:06'It's a catastrophe': Moment blast rips through Serbia explosives factory At scene of Kyiv car bomb attack that killed Ukrainian military chiefs."
+---
+
+Video, 00:01:20How South Korea tackles cheating on its college exam Stray Kids say they feel really old after nine years in K-pop - despite all being under 30. Video, 00:00:59Watch: Crowds cross border in major Ukraine-Russia prisoner swap Watch: Massive search operation after mine explosion in West Bengal. Video, 00:01:15Watch: Massive search operation after mine explosion in West Bengal A hug, tears and a message of hope - watch Joanne Young and Gisèle Pelicot's emotional encounter.
+
+Video, 00:02:27A hug, tears and a message of hope - watch Joanne Young and Gisèle Pelicot's emotional encounter 'Some of them I do not like': Trump on G20 leaders Video, 00:00:39'Some of them I do not like': Trump on G20 leaders Watch Joanne Young in BBC interview: 'I could have died' Video, 00:04:12Watch Joanne Young in BBC interview: 'I could have died' Scores killed as earthquake strikes mountainous Chinese region. Video, 00:01:06'It's a catastrophe': Moment blast rips through Serbia explosives factory At scene of Kyiv car bomb attack that killed Ukrainian military chiefs.

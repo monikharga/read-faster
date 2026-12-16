@@ -1,0 +1,12 @@
+---
+title: "Google’s answer to Meta Muse and OpenAI Dots is here – and it’s free"
+description: "The new Gemini AI agent can proactively write your emails, manage your calendar, and even call businesses for you."
+pubDate: 2026-12-15T21:23:38.000Z
+source: "https://www.zdnet.com/innovation/how-to-use-google-gemini-free-ai-agent-muse-dots-rival/"
+sourceName: "ZDNet"
+summary: "The new Gemini AI agent can proactively write your emails, manage your calendar, and even call businesses for you. Google has launched a new free Gemini AI agent that can read your emails, manage your schedule, make purchases, and even handle basic errands. Also: I tried OpenAI's Skydive agent – it's fast, eager, and expensive The upgrade, which lives in its own tab and can connect to Google Docs, Sheets, Calendar, and Gmail, essentially moves Gemini from a series of isolated chats (you can still access your old chats at any time) into one connected conversation that follows you throughout your day, making changes on the fly as things shift. Instead of just knowing, like answering a query of \"Find me three plumbers nearby,\" Gemini's agent is now capable of taking action, like answering a query of \"Find me three plumbers nearby and tell me each one's service charge.\" The agent can also draft emails, make calendar updates based on emails, and proactively watch for problems like appointment clashes."
+---
+
+The new Gemini AI agent can proactively write your emails, manage your calendar, and even call businesses for you. Google has launched a new free Gemini AI agent that can read your emails, manage your schedule, make purchases, and even handle basic errands. Also: I tried OpenAI's Skydive agent – it's fast, eager, and expensive The upgrade, which lives in its own tab and can connect to Google Docs, Sheets, Calendar, and Gmail, essentially moves Gemini from a series of isolated chats (you can still access your old chats at any time) into one connected conversation that follows you throughout your day, making changes on the fly as things shift.
+
+Instead of just knowing, like answering a query of "Find me three plumbers nearby," Gemini's agent is now capable of taking action, like answering a query of "Find me three plumbers nearby and tell me each one's service charge." The agent can also draft emails, make calendar updates based on emails, and proactively watch for problems like appointment clashes.

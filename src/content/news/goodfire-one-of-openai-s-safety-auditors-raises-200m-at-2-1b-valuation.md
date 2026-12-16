@@ -1,0 +1,12 @@
+---
+title: "Goodfire, one of OpenAI’s safety auditors, raises $200M at $2.1B valuation"
+description: "Goodfire, an AI safety startup that helps AI labs \"interpret\" AI behavior, has raised $200 million in a Series C…"
+pubDate: 2026-12-15T23:35:00.000Z
+source: "https://techcrunch.com/2026/12/15/goodfire-one-of-openais-safety-auditors-raises-200m-at-2-1b-valuation/"
+sourceName: "TechCrunch"
+summary: "Goodfire, an AI safety startup that helps AI labs \"interpret\" AI behavior, has raised $200 million in a Series C round, it announced. Although major labs are the creators of powerful AI models, the behavior of these models isn't always predictable (or desirable). (OpenAI is also working with safety organizations Apollo Research, METR, Transluce, the AI lab said.) Both OpenAI and Anthropic, who have published report after report on on AI safety incidents, have proposed embedded auditors as one part of their solutions. Other investors participating in the round include Zanbato, Battery Ventures, and Sound Ventures, as well as previous supporters like Lightspeed, Juniper Ventures, Menlo Park Ventures, and Salesforce. \"Assuming our research continues to go well, solving interpretability will let us monitor for undesired behavior by reading a model's internal signals, comprehensively debug misalignment at its source during training, and intentionally design models that are aligned with our values,\" Eric Ho, the company's co-founder and CEO, wrote Tuesday."
+---
+
+Goodfire, an AI safety startup that helps AI labs "interpret" AI behavior, has raised $200 million in a Series C round, it announced. Although major labs are the creators of powerful AI models, the behavior of these models isn't always predictable (or desirable). (OpenAI is also working with safety organizations Apollo Research, METR, Transluce, the AI lab said.) Both OpenAI and Anthropic, who have published report after report on on AI safety incidents, have proposed embedded auditors as one part of their solutions.
+
+Other investors participating in the round include Zanbato, Battery Ventures, and Sound Ventures, as well as previous supporters like Lightspeed, Juniper Ventures, Menlo Park Ventures, and Salesforce. "Assuming our research continues to go well, solving interpretability will let us monitor for undesired behavior by reading a model's internal signals, comprehensively debug misalignment at its source during training, and intentionally design models that are aligned with our values," Eric Ho, the company's co-founder and CEO, wrote Tuesday.
