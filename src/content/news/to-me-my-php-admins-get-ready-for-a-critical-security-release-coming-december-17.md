@@ -1,0 +1,10 @@
+---
+title: "To Me, My PHP Admins! Get Ready for a Critical Security Release Coming December 17"
+description: "The development comes nearly a month after the PHP Foundation released security updates to address multiple critical security flaws, including…"
+pubDate: 2026-12-17T08:47:35.000Z
+source: "https://thehackernews.com/2026/12/to-me-my-php-admins-get-ready-for.html"
+sourceName: "The Hacker News"
+summary: "The development comes nearly a month after the PHP Foundation released security updates to address multiple critical security flaws, including CVE-2026-115560 and CVE-2026-129289, that could be exploited to achieve remote code execution on affected deployments. \"When one part of a deployment writes sessions in the php_binary or php_serialize format and another part reads them in the default php format, a single | in a form field becomes an unserialize() of attacker data. With a stock gadget from Guzzle, that is remote code execution as the PHP worker.\" CVE-2026-129289, according to security researcher Aviral Srivastava, is a decade-old PHP request smuggling flaw that allows an unauthenticated attacker to turn unread HTTP request data into an unauthorized FastCGI request and remote code execution."
+---
+
+The development comes nearly a month after the PHP Foundation released security updates to address multiple critical security flaws, including CVE-2026-115560 and CVE-2026-129289, that could be exploited to achieve remote code execution on affected deployments. "When one part of a deployment writes sessions in the php_binary or php_serialize format and another part reads them in the default php format, a single | in a form field becomes an unserialize() of attacker data. With a stock gadget from Guzzle, that is remote code execution as the PHP worker." CVE-2026-129289, according to security researcher Aviral Srivastava, is a decade-old PHP request smuggling flaw that allows an unauthenticated attacker to turn unread HTTP request data into an unauthorized FastCGI request and remote code execution.
