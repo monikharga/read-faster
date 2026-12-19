@@ -1,0 +1,12 @@
+---
+title: "Google Finds New Way to Trigger Critical Linux Kernel Flaw Without Multipath TCP"
+description: "A critical flaw in the Linux kernel's TCP code has been triggered over a single ordinary TCP connection, in a…"
+pubDate: 2026-12-19T07:23:54.000Z
+source: "https://thehackernews.com/2026/12/google-finds-new-way-to-trigger.html"
+sourceName: "The Hacker News"
+summary: "A critical flaw in the Linux kernel's TCP code has been triggered over a single ordinary TCP connection, in a lab test that Google Project Zero researcher Jann Horn published yesterday. The kernel hands a connection request's IP options to the new socket without copying them, and a badly timed retransmission can leave one processor core reading those options after another has freed them, a bug type called a use-after-free. The bug has been present since kernel version 4.4, which means unpatched systems going back years carry it wherever they accept inbound IPv4 TCP connections. Multipath TCP, or MPTCP, is an optional feature that lets a single connection use multiple network paths at once, and until this week, it was the main publicly discussed route to the flaw. Red Hat says the same in stronger terms in a bulletin updated December 5: turning MPTCP off is not a complete defense, the feature is not needed to reach the bug, and Red Hat Enterprise Linux is still vulnerable even though it ships with MPTCP disabled."
+---
+
+A critical flaw in the Linux kernel's TCP code has been triggered over a single ordinary TCP connection, in a lab test that Google Project Zero researcher Jann Horn published yesterday. The kernel hands a connection request's IP options to the new socket without copying them, and a badly timed retransmission can leave one processor core reading those options after another has freed them, a bug type called a use-after-free. The bug has been present since kernel version 4.4, which means unpatched systems going back years carry it wherever they accept inbound IPv4 TCP connections.
+
+Multipath TCP, or MPTCP, is an optional feature that lets a single connection use multiple network paths at once, and until this week, it was the main publicly discussed route to the flaw. Red Hat says the same in stronger terms in a bulletin updated December 5: turning MPTCP off is not a complete defense, the feature is not needed to reach the bug, and Red Hat Enterprise Linux is still vulnerable even though it ships with MPTCP disabled.

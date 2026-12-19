@@ -1,0 +1,12 @@
+---
+title: "Five Fake Meta Muse Apps on Apple's App Store Hijack Facebook Accounts Despite 2FA"
+description: "Meta is introducing a new optional feature called Interests to its Muse artificial intelligence (AI) agent that lets it share…"
+pubDate: 2026-12-19T06:57:04.000Z
+source: "https://thehackernews.com/2026/12/five-fake-meta-muse-apps-on-apples-app.html"
+sourceName: "The Hacker News"
+summary: "Meta is introducing a new optional feature called Interests to its Muse artificial intelligence (AI) agent that lets it share users' interests and shopping preferences with Facebook and Instagram. The fundamental idea is that information gleaned from a user's chat with Muse will be used to deliver tailored content or ads they see on Facebook or Instagram. As an example, Meta said a user might see more Reels featuring scenic trails and ads about hiking gear if they have been chatting with Muse about hiking. \"Interests is enabled for new users by default, but all users can choose to enable or disable Interests at any time.\" The development comes as Meta has begun testing with outside users a more private version of Muse where even the company cannot access the contents of users' conversations, according to Axios. It also coincides with the discovery of five fake apps impersonating Meta Muse on Apple's App Store that are used to steal users' Facebook accounts, according to security researcher Hussein Saleh."
+---
+
+Meta is introducing a new optional feature called Interests to its Muse artificial intelligence (AI) agent that lets it share users' interests and shopping preferences with Facebook and Instagram. The fundamental idea is that information gleaned from a user's chat with Muse will be used to deliver tailored content or ads they see on Facebook or Instagram. As an example, Meta said a user might see more Reels featuring scenic trails and ads about hiking gear if they have been chatting with Muse about hiking.
+
+"Interests is enabled for new users by default, but all users can choose to enable or disable Interests at any time." The development comes as Meta has begun testing with outside users a more private version of Muse where even the company cannot access the contents of users' conversations, according to Axios. It also coincides with the discovery of five fake apps impersonating Meta Muse on Apple's App Store that are used to steal users' Facebook accounts, according to security researcher Hussein Saleh.
