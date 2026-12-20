@@ -1,0 +1,14 @@
+---
+title: "Removing short polymer chains helps organic semiconductors perform more consistently"
+description: "Your browser will ask for permission next Phys.org can't send alerts until you allow them in your browser."
+pubDate: 2026-12-19T16:00:01.000Z
+source: "https://phys.org/news/2026-12-short-polymer-chains-semiconductors.html"
+sourceName: "Phys.org"
+summary: "Your browser will ask for permission next Phys.org can't send alerts until you allow them in your browser. Editors have highlighted the following attributes while ensuring the content's credibility: An adapted size-exclusion chromatography method exploits the tendency of longer conjugated polymer chains to aggregate in solution, enabling removal of shorter chains. Purification improves the consistency of electrochemical properties and device performance across production batches. Most conventional semiconductors are made from silicon, and their production requires large amounts of energy and may involve environmentally harmful chemicals. Unlike conventional semiconductors, organic semiconductors are made from carbon-based materials, such as conjugated polymers that can transport electronic charge. The research group led by Alexander Giovannitti at the Department of Chemistry and Chemical Engineering at Chalmers develops conjugated polymers tailor-made for various applications, including polymeric electrode materials for electrosynthesis, batteries and electrochemical transistors. In a recent study published in Advanced Science, the researchers present a new method for purifying these polymers."
+---
+
+Your browser will ask for permission next Phys.org can't send alerts until you allow them in your browser. Editors have highlighted the following attributes while ensuring the content's credibility: An adapted size-exclusion chromatography method exploits the tendency of longer conjugated polymer chains to aggregate in solution, enabling removal of shorter chains. Purification improves the consistency of electrochemical properties and device performance across production batches.
+
+Most conventional semiconductors are made from silicon, and their production requires large amounts of energy and may involve environmentally harmful chemicals. Unlike conventional semiconductors, organic semiconductors are made from carbon-based materials, such as conjugated polymers that can transport electronic charge. The research group led by Alexander Giovannitti at the Department of Chemistry and Chemical Engineering at Chalmers develops conjugated polymers tailor-made for various applications, including polymeric electrode materials for electrosynthesis, batteries and electrochemical transistors.
+
+In a recent study published in Advanced Science, the researchers present a new method for purifying these polymers.

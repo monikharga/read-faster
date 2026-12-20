@@ -1,0 +1,14 @@
+---
+title: "Researchers develop new ways to understand binding in complex proteins"
+description: "Editors have highlighted the following attributes while ensuring the content's credibility: Jointly analyzing amyloid binding data from experiments that varied…"
+pubDate: 2026-12-20T00:30:01.000Z
+source: "https://phys.org/news/2026-12-ways-complex-proteins.html"
+sourceName: "Phys.org"
+summary: "Editors have highlighted the following attributes while ensuring the content's credibility: Jointly analyzing amyloid binding data from experiments that varied either ligand or amyloid concentration narrowed the range of estimated equilibrium constants compared with analyzing each dataset separately. This approach may improve estimates of binding affinity for other fibrillar biomolecules. Rice University's Angel Martí recently published a paper in Biophysical Journal describing an important component of this binding process. \"Metals, sugars and proteins attach to the plaques at what we call binding sites and create buildup that can add to disease progression,\" said Martí, the Harry C. \"If we can understand the molecular affinities to those binding sites, we could design therapeutic molecules that attach to them better and faster than other materials. These therapeutic molecules could then either block the formation of coronas by preventing other molecules from binding or, potentially, deliver drugs directly to the plaque itself.\" Amyloid binding sites have been complicated to understand. This constant is a key part of mathematically defining the affinity, or binding strength, of the sites."
+---
+
+Editors have highlighted the following attributes while ensuring the content's credibility: Jointly analyzing amyloid binding data from experiments that varied either ligand or amyloid concentration narrowed the range of estimated equilibrium constants compared with analyzing each dataset separately. This approach may improve estimates of binding affinity for other fibrillar biomolecules. Rice University's Angel Martí recently published a paper in Biophysical Journal describing an important component of this binding process.
+
+"Metals, sugars and proteins attach to the plaques at what we call binding sites and create buildup that can add to disease progression," said Martí, the Harry C. "If we can understand the molecular affinities to those binding sites, we could design therapeutic molecules that attach to them better and faster than other materials. These therapeutic molecules could then either block the formation of coronas by preventing other molecules from binding or, potentially, deliver drugs directly to the plaque itself." Amyloid binding sites have been complicated to understand.
+
+This constant is a key part of mathematically defining the affinity, or binding strength, of the sites.
