@@ -1,0 +1,12 @@
+---
+title: "A Dutch train platform reveals the physics of waiting"
+description: "Editors have highlighted the following attributes while ensuring the content's credibility: Analysis of 2,629 snapshots of waiting passengers on a…"
+pubDate: 2026-12-21T05:00:02.000Z
+source: "https://phys.org/news/2026-12-dutch-platform-reveals-physics.html"
+sourceName: "Phys.org"
+summary: "Editors have highlighted the following attributes while ensuring the content's credibility: Analysis of 2,629 snapshots of waiting passengers on a train platform separated the effects of attraction to platform features from the tendency to maintain personal space. Full disclaimer At Eindhoven Central Station in the Netherlands, between two buildings, one of which houses a café and a waiting room, there is a bench on platform 2, between tracks 3 and 4. Every day, hundreds of people come and go around it: some sit down, others give up because it is already occupied, and others stand nearby, alone or in company. A train arrives; people leave; others arrive. As part of a study conducted by researchers at Eindhoven University of Technology, that very bench and the platform it stands on were observed over an extended period of time. The authors analyzed pedestrian positions on the platform, recorded anonymously over 60 consecutive days in the spring of 2022, and developed a mathematical model to describe how people distribute themselves in space while waiting in a public place."
+---
+
+Editors have highlighted the following attributes while ensuring the content's credibility: Analysis of 2,629 snapshots of waiting passengers on a train platform separated the effects of attraction to platform features from the tendency to maintain personal space. Full disclaimer At Eindhoven Central Station in the Netherlands, between two buildings, one of which houses a café and a waiting room, there is a bench on platform 2, between tracks 3 and 4. Every day, hundreds of people come and go around it: some sit down, others give up because it is already occupied, and others stand nearby, alone or in company.
+
+A train arrives; people leave; others arrive. As part of a study conducted by researchers at Eindhoven University of Technology, that very bench and the platform it stands on were observed over an extended period of time. The authors analyzed pedestrian positions on the platform, recorded anonymously over 60 consecutive days in the spring of 2022, and developed a mathematical model to describe how people distribute themselves in space while waiting in a public place.

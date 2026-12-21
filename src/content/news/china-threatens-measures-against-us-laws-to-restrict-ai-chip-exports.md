@@ -1,0 +1,10 @@
+---
+title: "China threatens 'measures' against US laws to restrict AI chip exports"
+description: "Nvidia boss Jensen Huang had an extramarital affair with a suspected Chinese spy China has threatened to take \"resolute measures\"…"
+pubDate: 2026-12-21T11:21:05.000Z
+source: "https://www.bbc.co.uk/news/articles/cqp88nw0nxyyo?at_medium=RSS&at_campaign=rss"
+sourceName: "BBC Technology"
+summary: "Nvidia boss Jensen Huang had an extramarital affair with a suspected Chinese spy China has threatened to take \"resolute measures\" ahead of a US vote on new laws to restrict Beijing's access to advanced AI chips, following the scandal at American semiconductor giant Nvidia. Concern in the US that advanced chips have been illegally diverted to China deepened when it emerged that Nvidia chief executive, Jensen Huang, had an affair with a businesswoman suspected of being a Chinese spy. A spokesperson for China's Foreign Ministry said: \"China will take resolute measures to firmly safeguard its sovereignty, security and development interests, and to protect the legitimate rights and interests of Chinese enterprises.\" Calls for tighter controls on advanced technology have grown since Huang was grilled by Congress about whether he knew chips were being smuggled into China."
+---
+
+Nvidia boss Jensen Huang had an extramarital affair with a suspected Chinese spy China has threatened to take "resolute measures" ahead of a US vote on new laws to restrict Beijing's access to advanced AI chips, following the scandal at American semiconductor giant Nvidia. Concern in the US that advanced chips have been illegally diverted to China deepened when it emerged that Nvidia chief executive, Jensen Huang, had an affair with a businesswoman suspected of being a Chinese spy. A spokesperson for China's Foreign Ministry said: "China will take resolute measures to firmly safeguard its sovereignty, security and development interests, and to protect the legitimate rights and interests of Chinese enterprises." Calls for tighter controls on advanced technology have grown since Huang was grilled by Congress about whether he knew chips were being smuggled into China.

@@ -1,0 +1,12 @@
+---
+title: "Indonesia seeds clouds hoping to limit floods, landslides"
+description: "Your browser will ask for permission next Phys.org can't send alerts until you allow them in your browser."
+pubDate: 2026-12-21T09:24:16.000Z
+source: "https://phys.org/news/2026-12-indonesia-seeds-clouds-limit-landslides.html"
+sourceName: "Phys.org"
+summary: "Your browser will ask for permission next Phys.org can't send alerts until you allow them in your browser. Editors have highlighted the following attributes while ensuring the content's credibility: Indonesia is seeding offshore clouds near Sumatra and Java to induce rain over the sea and reduce flood and landslide risk on land. Full disclaimer Planes are crisscrossing the skies over Indonesia's Sumatra and Java islands, seeding clouds in a bid to move rainfall from land to sea as flooding has damaged hundreds of homes across the vast archipelago and claimed at least three lives, officials said Monday. As the annual wet season takes hold—following hot on the heels of months of devastating wildfires in several provinces of the Southeast Asian country—the country is relying on weather modification to \"minimize the threat of hydrometeorological disasters,\" Tri Handoko Seto of the BMKG meteorology agency told AFP. Tri said about 20 civilian and five military aircraft were deployed to fly cloud-seeding sorties over Aceh on Sumatra island and over Greater Jakarta and East Java."
+---
+
+Your browser will ask for permission next Phys.org can't send alerts until you allow them in your browser. Editors have highlighted the following attributes while ensuring the content's credibility: Indonesia is seeding offshore clouds near Sumatra and Java to induce rain over the sea and reduce flood and landslide risk on land. Full disclaimer Planes are crisscrossing the skies over Indonesia's Sumatra and Java islands, seeding clouds in a bid to move rainfall from land to sea as flooding has damaged hundreds of homes across the vast archipelago and claimed at least three lives, officials said Monday.
+
+As the annual wet season takes hold—following hot on the heels of months of devastating wildfires in several provinces of the Southeast Asian country—the country is relying on weather modification to "minimize the threat of hydrometeorological disasters," Tri Handoko Seto of the BMKG meteorology agency told AFP. Tri said about 20 civilian and five military aircraft were deployed to fly cloud-seeding sorties over Aceh on Sumatra island and over Greater Jakarta and East Java.
