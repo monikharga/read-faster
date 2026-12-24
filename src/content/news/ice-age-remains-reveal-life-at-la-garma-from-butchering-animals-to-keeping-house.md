@@ -1,0 +1,12 @@
+---
+title: "Ice Age remains reveal life at La Garma, from butchering animals to keeping house"
+description: "Editors have highlighted the following attributes while ensuring the content's credibility: Noninvasive mapping of a 17,000-year-old dwelling at La Garma…"
+pubDate: 2026-12-23T22:00:01.000Z
+source: "https://phys.org/news/2026-12-ice-age-reveal-life-la.html"
+sourceName: "Phys.org"
+summary: "Editors have highlighted the following attributes while ensuring the content's credibility: Noninvasive mapping of a 17,000-year-old dwelling at La Garma showed that butchery and marrow extraction clustered around a central hearth. Red deer dominated the identified remains and were likely brought in whole, whereas only meat- and marrow-rich horse parts were carried in. Full disclaimer Over 10,000 years ago, an entrance to the La Garma cave in Cantabria, Spain, collapsed, permanently sealing away the lives and stories of people who may have lived there. Fast-forward to recent times: Animal remains found in the unusually well-preserved dwelling area inside the cave are helping scientists understand how Ice Age hunter-gatherers organized their daily home life and diet in a cave dwelling roughly 17,000 years ago. The main focus of this new study in PLOS One was Structure I-A, Zone I, an enclosure of roughly 5 square meters (54 square feet) in the cave system's Lower Gallery that was still in use around 15,800–15,200 B.C., during the Middle Magdalenian."
+---
+
+Editors have highlighted the following attributes while ensuring the content's credibility: Noninvasive mapping of a 17,000-year-old dwelling at La Garma showed that butchery and marrow extraction clustered around a central hearth. Red deer dominated the identified remains and were likely brought in whole, whereas only meat- and marrow-rich horse parts were carried in. Full disclaimer Over 10,000 years ago, an entrance to the La Garma cave in Cantabria, Spain, collapsed, permanently sealing away the lives and stories of people who may have lived there.
+
+Fast-forward to recent times: Animal remains found in the unusually well-preserved dwelling area inside the cave are helping scientists understand how Ice Age hunter-gatherers organized their daily home life and diet in a cave dwelling roughly 17,000 years ago. The main focus of this new study in PLOS One was Structure I-A, Zone I, an enclosure of roughly 5 square meters (54 square feet) in the cave system's Lower Gallery that was still in use around 15,800–15,200 B.C., during the Middle Magdalenian.

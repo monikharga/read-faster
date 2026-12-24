@@ -1,0 +1,12 @@
+---
+title: "Sam Altman proposes a new federal agency, says AI safety ‘requires the attention of the federal government’"
+description: "government to start a new federal agency tasked with protecting the public from AI harms while also ensuring that people…"
+pubDate: 2026-12-23T22:19:38.000Z
+source: "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/"
+sourceName: "TechCrunch"
+summary: "government to start a new federal agency tasked with protecting the public from AI harms while also ensuring that people benefit from the technology. \"Models are now smarter than people in some important ways, and this is a qualitative shift that requires the attention of the federal government.\" Altman and his peers, including Anthropic CEO Dario Amodei and SpaceXAI CEO Elon Musk, have agreed that it is necessary to slow the pace of AI advancement. Altman said the agency he is proposing should only focus on the most capable AI labs, and \"only on systems reasonably capable of causing catastrophic harm.\" These systems would have to abide by \"common capability limits\" and meet \"safety case requirements\" to advance beyond them. \"Eventually, we believe this agency will have to place limits on how smart AI can be relative to people to ensure that people stay in control of the future (these limits can go up over time as human capability increases),\" Altman wrote."
+---
+
+government to start a new federal agency tasked with protecting the public from AI harms while also ensuring that people benefit from the technology. "Models are now smarter than people in some important ways, and this is a qualitative shift that requires the attention of the federal government." Altman and his peers, including Anthropic CEO Dario Amodei and SpaceXAI CEO Elon Musk, have agreed that it is necessary to slow the pace of AI advancement. Altman said the agency he is proposing should only focus on the most capable AI labs, and "only on systems reasonably capable of causing catastrophic harm." These systems would have to abide by "common capability limits" and meet "safety case requirements" to advance beyond them.
+
+"Eventually, we believe this agency will have to place limits on how smart AI can be relative to people to ensure that people stay in control of the future (these limits can go up over time as human capability increases)," Altman wrote.
