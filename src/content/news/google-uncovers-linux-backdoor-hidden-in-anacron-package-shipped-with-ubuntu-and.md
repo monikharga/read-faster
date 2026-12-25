@@ -1,0 +1,12 @@
+---
+title: "Google Uncovers Linux Backdoor Hidden in Anacron Package Shipped with Ubuntu and Debian"
+description: "\"This backdoor allows an attacker to run a 4 KB payload matching a specific sha256 hash as root."
+pubDate: 2026-12-25T05:46:28.000Z
+source: "https://thehackernews.com/2026/12/google-uncovers-linux-backdoor-hidden.html"
+sourceName: "The Hacker News"
+summary: "\"This backdoor allows an attacker to run a 4 KB payload matching a specific sha256 hash as root. Specifically, the bug fix ostensibly adds support for checking the hashes of anacron files, but conceals a backdoor in the new code within \"readtab.c.\" \"The backdoor adds code to read_tab that checks if a specific /tmp/anacron-XXXXXXX file exists and is exactly 4 KB,\" Schaezlein explained. \"If this check passes, the backdoor loads a hidden hash from the error message in env_hash_line and calls the new parse_line function to Base64-decode the error into a SHA-256 hash.\" The env_hash_line function then stores a backdoor job in sen_job_rec, which is later copied to first_job_rec in check_hash_env. \"In launch_job, the backdoor adds a new setup_mail function that calls a new message_id_header function that performs the actual hash checking,\" Schaezlein noted. The payload, whose exact functionality remains unknown, has the following SHA-256 hash - It's suspected to be a stager that allows the attacker to run arbitrary code as root, Google's security team said."
+---
+
+"This backdoor allows an attacker to run a 4 KB payload matching a specific sha256 hash as root. Specifically, the bug fix ostensibly adds support for checking the hashes of anacron files, but conceals a backdoor in the new code within "readtab.c." "The backdoor adds code to read_tab that checks if a specific /tmp/anacron-XXXXXXX file exists and is exactly 4 KB," Schaezlein explained. "If this check passes, the backdoor loads a hidden hash from the error message in env_hash_line and calls the new parse_line function to Base64-decode the error into a SHA-256 hash." The env_hash_line function then stores a backdoor job in sen_job_rec, which is later copied to first_job_rec in check_hash_env.
+
+"In launch_job, the backdoor adds a new setup_mail function that calls a new message_id_header function that performs the actual hash checking," Schaezlein noted. The payload, whose exact functionality remains unknown, has the following SHA-256 hash - It's suspected to be a stager that allows the attacker to run arbitrary code as root, Google's security team said.

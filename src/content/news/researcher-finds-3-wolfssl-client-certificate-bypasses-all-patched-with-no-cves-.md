@@ -1,0 +1,12 @@
+---
+title: "Researcher Finds 3 wolfSSL Client Certificate Bypasses, All Patched With No CVEs to Track"
+description: "An nginx server that rejected a client's certificate accepted the same client's next request, because the failed first attempt had…"
+pubDate: 2026-12-25T09:15:38.000Z
+source: "https://thehackernews.com/2026/12/researcher-finds-3-wolfssl-client.html"
+sourceName: "The Hacker News"
+summary: "An nginx server that rejected a client's certificate accepted the same client's next request, because the failed first attempt had changed which certificate authorities the server trusted. The result, disclosed this week by security researcher Abhinav Agarwal, is one of three ways he found to get past client certificate authentication in wolfSSL, a TLS library that servers and embedded devices use in place of OpenSSL. Client certificate authentication, often called mutual TLS or mTLS, requires a server to verify every connecting client against a list of trusted certificate issuers. Agarwal described the three bypasses in a disclosure post to the oss-security mailing list, with results from nginx 1.28.1 built against wolfSSL and configured with ssl_verify_client on, the setting that requires and verifies a client certificate. In the first case, a certificate authority sent by the client stayed trusted after a failed connection until the server's worker process was replaced, the post says."
+---
+
+An nginx server that rejected a client's certificate accepted the same client's next request, because the failed first attempt had changed which certificate authorities the server trusted. The result, disclosed this week by security researcher Abhinav Agarwal, is one of three ways he found to get past client certificate authentication in wolfSSL, a TLS library that servers and embedded devices use in place of OpenSSL. Client certificate authentication, often called mutual TLS or mTLS, requires a server to verify every connecting client against a list of trusted certificate issuers.
+
+Agarwal described the three bypasses in a disclosure post to the oss-security mailing list, with results from nginx 1.28.1 built against wolfSSL and configured with ssl_verify_client on, the setting that requires and verifies a client certificate. In the first case, a certificate authority sent by the client stayed trusted after a failed connection until the server's worker process was replaced, the post says.
