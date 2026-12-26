@@ -1,0 +1,12 @@
+---
+title: "Nexi Breach Exposes Card Data From About 42,000 Transactions, Including Some CVVs"
+description: "Italian payments group Nexi has disclosed that it detected unauthorized access to its systems, allowing the attackers to harvest sensitive…"
+pubDate: 2026-12-26T08:47:44.000Z
+source: "https://thehackernews.com/2026/12/nexi-breach-exposes-card-data-from.html"
+sourceName: "The Hacker News"
+summary: "Italian payments group Nexi has disclosed that it detected unauthorized access to its systems, allowing the attackers to harvest sensitive payment transaction data from a \"limited number\" of customers. The incident, which it detected on December 10, 2026, allowed unknown attackers to steal certain payment transaction data, including card details. \"It is important to note that, thanks to strong payment authentication protocols (e.g., smartphone app notifications and biometrics), knowledge of the data involved alone is not sufficient to complete transactions subject to these protocols,\" Nexi said in a statement earlier this week. In a follow-up statement shared on December 25, 2026, Nexi also emphasized that the incident impacted an \"extremely limited number of transactions and customers.\" Specifically, it's estimated to have affected card data relating to approximately 42,000 transactions, which it said represents 0.0001% of the approximately 42 billion transactions processed annually by Nexi Group."
+---
+
+Italian payments group Nexi has disclosed that it detected unauthorized access to its systems, allowing the attackers to harvest sensitive payment transaction data from a "limited number" of customers. The incident, which it detected on December 10, 2026, allowed unknown attackers to steal certain payment transaction data, including card details. "It is important to note that, thanks to strong payment authentication protocols (e.g., smartphone app notifications and biometrics), knowledge of the data involved alone is not sufficient to complete transactions subject to these protocols," Nexi said in a statement earlier this week.
+
+In a follow-up statement shared on December 25, 2026, Nexi also emphasized that the incident impacted an "extremely limited number of transactions and customers." Specifically, it's estimated to have affected card data relating to approximately 42,000 transactions, which it said represents 0.0001% of the approximately 42 billion transactions processed annually by Nexi Group.

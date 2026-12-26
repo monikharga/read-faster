@@ -1,0 +1,12 @@
+---
+title: "China warns of global economic chaos over US chip law"
+description: "Donald Trump speaks at Mar-a-Lago in Palm Beach, Florida on 24 December China has warned that new US controls on…"
+pubDate: 2026-12-25T14:01:20.000Z
+source: "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno?at_medium=RSS&at_campaign=rss"
+sourceName: "BBC Technology"
+summary: "Donald Trump speaks at Mar-a-Lago in Palm Beach, Florida on 24 December China has warned that new US controls on chip exports will lead to \"massive disruption and chaos in international supply chains\" if they become law. The Chinese Commerce Ministry said in an unusually strong and direct statement that the legislation \"seriously interferes with the sovereignty of other countries\" and \"severely undermines the international economic and trade order\". Trump acknowledged the potentially serious impact on the global economy on Wednesday, when he told the Wall Street Journal that the new laws would \"likely cause a large-scale trade war and worse\". The strength of the language used in the Chinese statement calls into question the extension to the trade war truce that the world's two biggest economies announced earlier this week. In a hint that he may try to limit the damage caused by the new chip controls, Trump emphasised that \"a lot of the details are up to the president\", before adding that \"we want to guard our elite chips, but other chips, we want to sell\"."
+---
+
+Donald Trump speaks at Mar-a-Lago in Palm Beach, Florida on 24 December China has warned that new US controls on chip exports will lead to "massive disruption and chaos in international supply chains" if they become law. The Chinese Commerce Ministry said in an unusually strong and direct statement that the legislation "seriously interferes with the sovereignty of other countries" and "severely undermines the international economic and trade order". Trump acknowledged the potentially serious impact on the global economy on Wednesday, when he told the Wall Street Journal that the new laws would "likely cause a large-scale trade war and worse".
+
+The strength of the language used in the Chinese statement calls into question the extension to the trade war truce that the world's two biggest economies announced earlier this week. In a hint that he may try to limit the damage caused by the new chip controls, Trump emphasised that "a lot of the details are up to the president", before adding that "we want to guard our elite chips, but other chips, we want to sell".
