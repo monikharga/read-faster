@@ -1,0 +1,12 @@
+---
+title: "New cell-level mapping links mitochondrial shape changes to gene expression"
+description: "Editors have highlighted the following attributes while ensuring the content's credibility: MORPH-MAP paired mitochondrial imaging with gene expression in individual…"
+pubDate: 2026-12-29T10:00:03.000Z
+source: "https://phys.org/news/2026-12-cell-links-mitochondrial-gene.html"
+sourceName: "Phys.org"
+summary: "Editors have highlighted the following attributes while ensuring the content's credibility: MORPH-MAP paired mitochondrial imaging with gene expression in individual human neural cells. Smaller mitochondria correlated with higher DNA damage response gene activity in Rett syndrome cells but not in controls. Blocking the pathway partially restored mitochondrial shape in culture, but the study included cells from only four donors. Researchers at Nagoya University in Japan have developed a new method that links mitochondrial shape with gene expression in the same individual human neural cells, paving the way for enhanced identification of disease-associated cellular changes. Called Morphology-Molecular Alignment Profiling, or MORPH-MAP, the new technique, published in Communications Biology, demonstrates how morphological variations in mitochondria found in human neural cells relate to gene expression in those cells—or, in this case, to clusters of genes that get activated at the same time in response to the cellular environment."
+---
+
+Editors have highlighted the following attributes while ensuring the content's credibility: MORPH-MAP paired mitochondrial imaging with gene expression in individual human neural cells. Smaller mitochondria correlated with higher DNA damage response gene activity in Rett syndrome cells but not in controls. Blocking the pathway partially restored mitochondrial shape in culture, but the study included cells from only four donors.
+
+Researchers at Nagoya University in Japan have developed a new method that links mitochondrial shape with gene expression in the same individual human neural cells, paving the way for enhanced identification of disease-associated cellular changes. Called Morphology-Molecular Alignment Profiling, or MORPH-MAP, the new technique, published in Communications Biology, demonstrates how morphological variations in mitochondria found in human neural cells relate to gene expression in those cells—or, in this case, to clusters of genes that get activated at the same time in response to the cellular environment.
