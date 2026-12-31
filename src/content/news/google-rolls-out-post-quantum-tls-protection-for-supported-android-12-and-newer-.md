@@ -1,0 +1,10 @@
+---
+title: "Google Rolls Out Post-Quantum TLS Protection for Supported Android 12 and Newer Devices"
+description: "In scenarios where the hybrid mechanism cannot be negotiated, Android will fallback to traditional algorithms in the following order -…"
+pubDate: 2026-12-31T08:34:19.000Z
+source: "https://thehackernews.com/2026/12/google-rolls-out-post-quantum-tls.html"
+sourceName: "The Hacker News"
+summary: "In scenarios where the hybrid mechanism cannot be negotiated, Android will fallback to traditional algorithms in the following order - \"Enabling hybrid key exchange (X25519MLKEM768) helps protect confidentiality, while adding ML-DSA support prepares Android for quantum-resistant authentication,\" Bram Bonné, Sebastian Poreba, and Shuaibo Huang from the Android team said. \"Android will also fall back to stronger classical policies, preferring P-384 and distrusting P-256 public CA roots and intermediates, as a safety net for servers that don't yet support post-quantum cryptography.\" Google also said it's phasing out trust in public P-256 Certificate Authority (CA) root and intermediate certificates using ECDSA P-256 shortly after Chrome's transition, which is scheduled to take effect on March 15, 2027."
+---
+
+In scenarios where the hybrid mechanism cannot be negotiated, Android will fallback to traditional algorithms in the following order - "Enabling hybrid key exchange (X25519MLKEM768) helps protect confidentiality, while adding ML-DSA support prepares Android for quantum-resistant authentication," Bram Bonné, Sebastian Poreba, and Shuaibo Huang from the Android team said. "Android will also fall back to stronger classical policies, preferring P-384 and distrusting P-256 public CA roots and intermediates, as a safety net for servers that don't yet support post-quantum cryptography." Google also said it's phasing out trust in public P-256 Certificate Authority (CA) root and intermediate certificates using ECDSA P-256 shortly after Chrome's transition, which is scheduled to take effect on March 15, 2027.

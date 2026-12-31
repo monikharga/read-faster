@@ -1,0 +1,12 @@
+---
+title: "Meta AI boss apologises for using slur and calling humans 'stupid' in leaked audio"
+description: "Alexandr Wang, chief AI officer of Meta, during the Bloomberg Tech conference in San Francisco in June Meta's chief AI…"
+pubDate: 2026-12-30T15:32:19.000Z
+source: "https://www.bbc.co.uk/news/articles/c6877pgrel7jo?at_medium=RSS&at_campaign=rss"
+sourceName: "BBC Technology"
+summary: "Alexandr Wang, chief AI officer of Meta, during the Bloomberg Tech conference in San Francisco in June Meta's chief AI officer Alexandr Wang has apologised after leaked audio captured him calling humans \"stupid\" and using an offensive slur about human intelligence at a private event. Warning: This story contains language some may find offensive \"As Meta's Chief AI Officer, I take seriously the risks associated with AI and believe it is important to discuss and debate them, but I firmly believe those risks can be mitigated which is the work we're doing every day in our lab,\" he said. In a statement released on X, external, Neil Mehta, the founder of the investment firm Greenoaks which was holding the private event, said it was \"important context\" that Wang's comments were \"part of a deliberate exercise in exploring intentionally provocative and hypothetical outcomes\". The 29-year-old was appointed Meta's first chief AI officer in 2025, after the social media giant bought a 49% stake in his data company, Scale AI, in a deal worth $14.3bn (roughly £11bn)."
+---
+
+Alexandr Wang, chief AI officer of Meta, during the Bloomberg Tech conference in San Francisco in June Meta's chief AI officer Alexandr Wang has apologised after leaked audio captured him calling humans "stupid" and using an offensive slur about human intelligence at a private event. Warning: This story contains language some may find offensive "As Meta's Chief AI Officer, I take seriously the risks associated with AI and believe it is important to discuss and debate them, but I firmly believe those risks can be mitigated which is the work we're doing every day in our lab," he said. In a statement released on X, external, Neil Mehta, the founder of the investment firm Greenoaks which was holding the private event, said it was "important context" that Wang's comments were "part of a deliberate exercise in exploring intentionally provocative and hypothetical outcomes".
+
+The 29-year-old was appointed Meta's first chief AI officer in 2025, after the social media giant bought a 49% stake in his data company, Scale AI, in a deal worth $14.3bn (roughly £11bn).
